@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vocabulayEnglish/static/css/main.c5bf867a.css",
+    "main.js": "/vocabulayEnglish/static/js/main.9a93c406.js",
+    "static/js/453.b8efee24.chunk.js": "/vocabulayEnglish/static/js/453.b8efee24.chunk.js",
+    "index.html": "/vocabulayEnglish/index.html",
+    "main.c5bf867a.css.map": "/vocabulayEnglish/static/css/main.c5bf867a.css.map",
+    "main.9a93c406.js.map": "/vocabulayEnglish/static/js/main.9a93c406.js.map",
+    "453.b8efee24.chunk.js.map": "/vocabulayEnglish/static/js/453.b8efee24.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c5bf867a.css",
+    "static/js/main.9a93c406.js"
+  ]
+}
