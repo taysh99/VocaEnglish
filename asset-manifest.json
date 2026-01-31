@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/VocaEnglish/static/css/main.c5bf867a.css",
+    "main.js": "/VocaEnglish/static/js/main.e76ecfd5.js",
+    "static/js/453.b8efee24.chunk.js": "/VocaEnglish/static/js/453.b8efee24.chunk.js",
+    "index.html": "/VocaEnglish/index.html",
+    "main.c5bf867a.css.map": "/VocaEnglish/static/css/main.c5bf867a.css.map",
+    "main.e76ecfd5.js.map": "/VocaEnglish/static/js/main.e76ecfd5.js.map",
+    "453.b8efee24.chunk.js.map": "/VocaEnglish/static/js/453.b8efee24.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c5bf867a.css",
+    "static/js/main.e76ecfd5.js"
+  ]
+}
